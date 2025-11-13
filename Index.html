@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <title>ระบบเช็คชื่อออนไลน์</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="container">
+    <h2>ระบบเช็คชื่อออนไลน์</h2>
+    
+    <!-- ส่วนเพิ่มชื่อนักเรียน -->
+    <div class="add-row">
+      <input id="studentName" placeholder="เพิ่มชื่อ..." autofocus autocomplete="off">
+      <button onclick="addStudent()">เพิ่มชื่อ</button>
+    </div>
+    
+    <!-- ส่วนเลือกวันที่ -->
+    <div class="date-row">
+      <span>ดูข้อมูลวันที่</span>
+      <select id="dateSelect" onchange="changeDay()"></select>
+      <button onclick="setToday()" style="background:#3faee4;">วันนี้</button>
+    </div>
+    
+    <!-- ตารางแสดงข้อมูล -->
+    <table>
+      <thead>
+        <tr>
+          <th>ที่</th>
+          <th>ชื่อ</th>
+          <th>มา</th>
+          <th>มาสาย</th>
+          <th>ลากิจ</th>
+          <th>ลาป่วย</th>
+          <th>เวลา/สถานะ</th>
+          <th>ลบ</th>
+        </tr>
+      </thead>
+      <tbody id="studentTable"></tbody>
+    </table>
+    
+    <!-- ส่วนแสดงบันทึก -->
+    <div class="history-block">
+      <h4>บันทึกของวันที่เลือก</h4>
+      <pre id="history"></pre>
+    </div>
+    
+    <div class="credit">ระบบเช็คชื่อออนไลน์ By GOD</div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,155 @@
+/* พื้นฐาน */
+body {
+  font-family: 'Prompt', sans-serif;
+  background: linear-gradient(135deg, #75dbf0 0%, #a7bfe8 100%);
+  margin: 0;
+  min-height: 100vh;
+}
+
+/* ภาชนะหลัก */
+.container {
+  max-width: 500px;
+  margin: 24px auto 0 auto;
+  background: #fff;
+  border-radius: 18px;
+  box-shadow: 0 6px 24px #72bada99;
+  padding: 28px 12px 18px;
+}
+
+/* หัวข้อ */
+h2 {
+  text-align: center;
+  color: #3474bb;
+  margin-top: 0;
+}
+
+/* ส่วนเพิ่มชื่อ */
+.add-row {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 14px;
+}
+
+.add-row input {
+  flex: 1;
+  border-radius: 8px;
+  border: 1px solid #bcd4dc;
+  padding: 9px;
+  font-size: 1.01em;
+}
+
+.add-row button {
+  border: none;
+  background: #14cb99;
+  color: #fff;
+  border-radius: 8px;
+  padding: 8px 15px;
+  font-size: 1em;
+  cursor: pointer;
+  transition: background 0.15s;
+}
+
+.add-row button:hover {
+  background: #117a6a;
+}
+
+/* ส่วนเลือกวันที่ */
+.date-row {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.date-row select {
+  font-size: 1em;
+  border-radius: 6px;
+  border: 1px solid #aacde7;
+  padding: 5px;
+}
+
+/* ตาราง */
+table {
+  border-collapse: collapse;
+  width: 100%;
+  background: #fff;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+th, td {
+  padding: 10px 5px;
+  text-align: center;
+}
+
+th {
+  background: #51b7f9;
+  color: #fff;
+  font-weight: 600;
+}
+
+tr:nth-child(even) td {
+  background: #f4fafd;
+}
+
+/* สถานะต่างๆ */
+.on-time {
+  color: #119600;
+  font-weight: bold;
+}
+
+.late {
+  color: #ff8800;
+  font-weight: bold;
+}
+
+.leave {
+  color: #db8413;
+  font-weight: bold;
+}
+
+.sick {
+  color: #9a57d3;
+  font-weight: bold;
+}
+
+/* ปุ่มลบ */
+.btn-del {
+  background: #e05c4b;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 4px 11px;
+  font-size: 0.98em;
+  cursor: pointer;
+}
+
+.btn-del:hover {
+  background: #b82013;
+}
+
+/* บันทึก */
+.history-block {
+  background: #ecf6fa;
+  border-radius: 9px;
+  padding: 10px 7px;
+  margin-top: 22px;
+}
+
+.history-block h4 {
+  margin: 0 0 2px 0;
+  font-size: 1.08em;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .container {
+    padding: 13px 3px 9px 3px;
+  }
+  
+  th, td {
+    font-size: 0.97em;
+    padding: 6px 2px;
+  }
+}
